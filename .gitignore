@@ -3,3 +3,23 @@
 
 # Ignore Gradle build output directory
 build
+
+# IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.tmp
+*.bak
+bin/

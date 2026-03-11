@@ -19,8 +19,8 @@ public class CustomUserDetails extends UserInfo
     Collection<? extends GrantedAuthority> authorities;
 
     public CustomUserDetails(UserInfo byUsername) {
-        this.username = byUsername.getUsername();
         this.password= byUsername.getPassword();
+        this.username = byUsername.getUsername();
         List<GrantedAuthority> auths = new ArrayList<>();
 
         for(UserRole role : byUsername.getRoles()){
